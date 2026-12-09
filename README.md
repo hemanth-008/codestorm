@@ -40,4 +40,5 @@ npm run dev
 
 The frontend defaults to a built-in mock telemetry stream (`VITE_USE_MOCK=1`) so it runs with no backend at all. Point it at a real backend with `VITE_API_URL`; see [`docs/DEPLOY.md`](docs/DEPLOY.md) for Render and Vercel, and [`docs/SECURITY_ENV.md`](docs/SECURITY_ENV.md) for enabling auth and signed telemetry.
 
-Built by [Hemanth Surya](https://github.com/hemanth-008) for CodeStorm 2K26. Project layout and the lane contract are in [`CONTRACT.md`](CONTRACT.md) and [`AGENTS.md`](AGENTS.md).
+Built by,
+ [HemanthSurya](https://github.com/hemanth-008) for CodeStorm 2K26. Project layout and the lane contract are in [`CONTRACT.md`](CONTRACT.md) and [`AGENTS.md`](AGENTS.md).
